@@ -1,0 +1,51 @@
+{
+  "geode": "5.11.2",
+  "gd": {
+    "win": "2.2081"
+  },
+  "id": "framesense.recorder",
+  "name": "FrameSense Recorder",
+  "version": "v0.10.10",
+  "developer": "FrameSense",
+  "description": "Save and share FSR macros, import Mega Hack GDR2 and analyze jumps in Normal or Practice.",
+  "resources": {
+    "files": [
+      "resources/*.wav"
+    ]
+  },
+  "settings": {
+    "turbo": {"type":"bool","name":"Turbo analysis","default":true,"description":"Batch full 240 Hz physics steps. Disable to use the fixed speed below."},
+    "tone-pack": {"type":"int","name":"Sound library (0-11)","min":0,"max":11,"default":0},
+    "scan-speed": {
+      "type": "int",
+      "name": "Analysis speed",
+      "description": "1 = normal, 2 = double, 4 = fast. Playback stays at normal speed.",
+      "default": 4,
+      "min": 1,
+      "max": 4
+    },
+    "timing-sound": {
+      "name": "Click tone volume",
+      "max": 100,
+      "description": "Independent of game SFX and music. Set to 0 to mute FrameSense tones.",
+      "min": 0,
+      "default": 65,
+      "type": "int"
+    },
+    "show-board": {
+      "type": "bool",
+      "name": "Frame counter on the left",
+      "default": true
+    },
+    "show-dots": {
+      "type": "bool",
+      "name": "Numbered circles at jumps",
+      "default": true
+    },
+    "show-ms": {
+      "type": "bool",
+      "name": "Last window in milliseconds",
+      "default": true
+    }
+  }
+}
